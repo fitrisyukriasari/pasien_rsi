@@ -41,7 +41,7 @@
 		
 		include_once("koneksi.php");
 				
-		$result = mysqli_query($mysqli, "INSERT INTO tbl_pasien(nama_pasien,jenis_kelamin_pasien,tgl_lahir_pasien,alamat_pasien) VALUES('$nama','$jenkel','$tglahir','$alamat')");
+		$result = mysqli_query($conn, "INSERT INTO tbl_pasien(nama_pasien,jenis_kelamin_pasien,tgl_lahir_pasien,alamat_pasien) VALUES('$nama','$jenkel','$tglahir','$alamat')");
 		
 		echo "Tambah berhasil. <a href='index.php'>Lihat Pasien</a>";
 	}
